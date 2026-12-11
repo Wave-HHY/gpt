@@ -87,3 +87,12 @@
 - 微信客服：**tuffycn**
 
 咨询订单问题时，请准备订单号和问题说明，方便客服核查。
+
+## QQ 交流、售后与福利群
+
+欢迎加入 QQ 群，交流使用心得、咨询售后问题，获取群内福利。
+
+- QQ 群号：**1031576988**
+- 加群方式：在 QQ 中搜索群号，或扫描下方二维码。
+
+<img src="https://raw.githubusercontent.com/ADDOTTT/gpt/main/assets/qq-community-group.png" alt="QQ 交流、售后与福利群二维码，群号 1031576988" width="360" />
