@@ -80,7 +80,7 @@
 
 ## 网站预览
 
-[![ProdClub 官网首页预览](prodclub-preview.jpg)](https://prodclub.ai/r/2QGNTB)
+[![ProdClub 官网首页预览](https://raw.githubusercontent.com/ADDOTTT/gpt/main/assets/prodclub-homepage.jpg)](https://prodclub.ai/r/2QGNTB)
 
 ## 客服与充值帮助
 
